@@ -12,7 +12,7 @@
 + [I can't find a solution to my problem here.](#others)
 
 ### <a name="sysreq"> Q: What are the minimum system requirements to run indic-keyboards? </a>
-**A:** indic-keyboards works on both linux and windows operating systems. Please see **SystemRequirements** wiki page to know more.
+**A:** indic-keyboards works on both linux and windows operating systems. Please see **System Requirements** wiki page to know more.
   
 ### <a name="run"> Q: How to run the software? </a>
 
