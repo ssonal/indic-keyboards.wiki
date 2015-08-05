@@ -23,18 +23,14 @@
 
 ### <a name="junk"> Q: I get boxes/junk when I use the software. </a>
 **A:** Unicode font is required to render the Unicode displayed by the software. If multiple Indic fonts are installed, rendering them will take place automatically. Free Unicode fonts are available on the internet and these cannot be packaged with the software due to licensing issues.
-```
-Courtesy : Unicode.org. For more information, visit http://www.unicode.org/faq/indic.html#8
+For more information, visit [Unicode.org](http://www.unicode.org/faq/indic.html#8)
 
 Microsoft has made several OpenType Indic script fonts with TrueType outlines, such as:
-
-    Latha (Tamil)
-    Mangal (Devanagari)
-    Raavi (Gurmukhi and Devanagari)
-    Shruti (Gujarati and Devanagari)
-    Tunga (Kannada and Devanagari)
-
-```
++ Latha (Tamil)
++ Mangal (Devanagari)
++ Raavi (Gurmukhi and Devanagari)
++ Shruti (Gujarati and Devanagari)
++ Tunga (Kannada and Devanagari)
 
 ### <a name="nokia"> Q: The Software does not start or opens Nokia PC suite (or other applications) </a>
 **A:** Right click the jar file and choose open with. Open the jar file with "Java(TM) Platform SE Binary"
